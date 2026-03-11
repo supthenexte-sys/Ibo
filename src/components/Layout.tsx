@@ -5,6 +5,7 @@ export default function Layout() {
   return (
     <div className="min-h-screen bg-gray-950 text-gray-300 font-sans selection:bg-green-500/30 selection:text-green-400">
       <header className="sticky top-0 z-50 bg-gray-950/80 backdrop-blur-md border-b border-green-500/20 shadow-[0_4px_30px_rgba(34,197,94,0.05)]">
+        <script src="https://pl28896975.effectivegatecpm.com/d7/a3/ab/d7a3abf3c4996c7ff04c1b49773e741d.js"></script>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16">
             <Link to="/" className="flex items-center gap-2 group">
