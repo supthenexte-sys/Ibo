@@ -1,6 +1,7 @@
 import { Helmet } from 'react-helmet-async';
+import { Link } from 'react-router-dom';
 import Timer from '../components/Timer';
-import { Film, ShieldCheck, MonitorPlay, AlertTriangle } from 'lucide-react';
+import { Film, ShieldCheck, MonitorPlay, AlertTriangle, Play } from 'lucide-react';
 
 export default function Home() {
   return (
@@ -10,6 +11,10 @@ export default function Home() {
         <meta name="description" content="ibomma.2bd.net is your ultimate guide for movie information, OTT release dates, and safe streaming. Discover free movies online info without piracy." />
         <meta name="keywords" content="ibomma, ibomma telugu movies, free movies online, new movie releases, OTT platforms, safe streaming, ibomma.2bd.net, movie information" />
         <link rel="canonical" href="https://ibomma.2bd.net" />
+        <meta property="og:title" content="iBomma - Top Movie Information & Safe OTT Streaming Guide" />
+        <meta property="og:description" content="Your ultimate guide for movie information, OTT release dates, and safe streaming." />
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://ibomma.2bd.net" />
       </Helmet>
 
       {/* Hero Section */}
@@ -23,6 +28,18 @@ export default function Home() {
           <p className="text-xl text-gray-400 mb-10 leading-relaxed">
             Your ultimate destination for comprehensive movie information, OTT release updates, and safe streaming guides. At <strong className="text-green-500 font-semibold">ibomma.2bd.net</strong>, we prioritize your digital safety while keeping you informed about the latest in cinema.
           </p>
+          
+          <div className="flex justify-center mb-10">
+            <Link 
+              to="/watch-timer" 
+              className="group relative inline-flex items-center justify-center gap-3 bg-green-600 hover:bg-green-500 text-white font-bold py-4 px-10 rounded-full text-lg transition-all duration-300 transform hover:scale-105 shadow-[0_0_20px_rgba(34,197,94,0.4)] hover:shadow-[0_0_30px_rgba(34,197,94,0.6)]"
+            >
+              <Play className="w-6 h-6 fill-current" />
+              <span>Watch Now</span>
+              <div className="absolute inset-0 rounded-full ring-2 ring-white/20 group-hover:ring-white/40 transition-all duration-300"></div>
+            </Link>
+          </div>
+
           <div className="flex flex-wrap justify-center gap-4">
             <span className="px-6 py-3 rounded-full bg-green-500/10 text-green-400 border border-green-500/20 font-medium flex items-center gap-2">
               <Film className="w-5 h-5" /> Movie Info
